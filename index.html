@@ -1,0 +1,142 @@
+
+<!DOCTYPE html>
+<html lang="my">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#E8F1FF">
+  <title>ZYK | ကိုယ်ပိုင် Portfolio</title>
+  <meta name="description" content="ကျွန်တော် ZYK ရဲ့ ကိုယ်ပိုင် Portfolio Website">
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: system-ui, sans-serif;
+      color: #27334A;
+      background: #F5F8FF;
+      line-height: 1.7;
+    }
+    header {
+      padding: 18px 7%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: #FFFFFF;
+    }
+    .logo { font-size: 25px; font-weight: 900; color: #4361EE; }
+    nav a {
+      text-decoration: none;
+      color: #43516B;
+      margin-left: 15px;
+      font-size: 14px;
+    }
+    .hero {
+      padding: 85px 8%;
+      background: linear-gradient(120deg,#E8F1FF,#DDF5EF,#EDE7FF);
+      text-align: center;
+    }
+    .tag {
+      display: inline-block;
+      background: white;
+      padding: 6px 16px;
+      border-radius: 30px;
+      color: #4361EE;
+      font-size: 13px;
+    }
+    h1 { font-size: clamp(35px,8vw,58px); margin: 20px 0 10px; }
+    .hero p { max-width: 550px; margin: auto; color: #56647B; }
+    .btn {
+      display: inline-block;
+      margin-top: 25px;
+      padding: 12px 24px;
+      border-radius: 12px;
+      background: #4361EE;
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    section { padding: 65px 8%; }
+    h2 { text-align: center; margin-bottom: 25px; font-size: 28px; }
+    .about {
+      max-width: 700px;
+      margin: auto;
+      text-align: center;
+    }
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+      gap: 18px;
+    }
+    .card {
+      padding: 25px;
+      border-radius: 20px;
+      background: white;
+      box-shadow: 0 5px 20px #263b5b10;
+    }
+    .card:nth-child(1) { background: #E8F1FF; }
+    .card:nth-child(2) { background: #DDF5EF; }
+    .card:nth-child(3) { background: #FFF0D9; }
+    .card h3 { margin-bottom: 8px; }
+    footer {
+      text-align: center;
+      padding: 25px;
+      background: #E8F1FF;
+      color: #56647B;
+    }
+    @media(max-width:600px) {
+      header { padding: 15px 5%; }
+      nav a { margin-left: 7px; font-size: 12px; }
+      .hero { padding: 70px 6%; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="logo">ZYK.</div>
+  <nav>
+    <a href="#home">ပင်မ</a>
+    <a href="#about">အကြောင်း</a>
+    <a href="#projects">Project</a>
+  </nav>
+</header>
+
+<main>
+  <div class="hero" id="home">
+    <span class="tag">မင်္ဂလာပါ 👋 ကျွန်တော် ZYK ပါ</span>
+    <h1>အနာဂတ်ကို နည်းပညာနဲ့ တည်ဆောက်မယ်။</h1>
+    <p>AI၊ နည်းပညာ၊ စီးပွားရေးနဲ့ ကိုယ်ပိုင်ဖန်တီးမှုတွေကို လေ့လာပြီး လက်တွေ့အကောင်အထည်ဖော်နေသူတစ်ယောက်ပါ။</p>
+    <a class="btn" href="#projects">ကျွန်တော့် Project များ →</a>
+  </div>
+
+  <section id="about">
+    <h2>ကျွန်တော်အကြောင်း</h2>
+    <div class="about">
+      <p>ကျွန်တော်ဟာ နည်းပညာအသစ်တွေကို လေ့လာရတာ နှစ်သက်ပြီး ကိုယ်ပိုင်စိတ်ကူးတွေကို လက်တွေ့ဖန်တီးဖို့ ကြိုးစားနေသူတစ်ယောက်ပါ။</p>
+    </div>
+  </section>
+
+  <section id="projects">
+    <h2>ကျွန်တော့် Project များ</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>🤖 ZYK AI</h3>
+        <p>AI နည်းပညာအခြေပြု ကိုယ်ပိုင်ဖန်တီးမှု။</p>
+      </div>
+      <div class="card">
+        <h3>💻 ZYK POS</h3>
+        <p>စီးပွားရေးလုပ်ငန်းများအတွက် POS System။</p>
+      </div>
+      <div class="card">
+        <h3>⚡ ZYK Electronics</h3>
+        <p>ကိုယ်ပိုင်အမှတ်တံဆိပ်နဲ့ နည်းပညာထုတ်ကုန်များ။</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  © 2026 ZYK. All rights reserved.
+</footer>
+
+</body>
+</html>
